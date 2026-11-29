@@ -36,7 +36,8 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="맵1"
+                    android:fontFamily="@font/youre_gone"
+                    android:text="@string/map_1"
                     android:textColor="#26384A"
                     android:textSize="18sp"
                     android:layout_marginTop="8dp" />
@@ -61,7 +62,8 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="맵2"
+                    android:fontFamily="@font/youre_gone"
+                    android:text="@string/map_2"
                     android:textColor="#26384A"
                     android:textSize="18sp"
                     android:layout_marginTop="8dp" />
